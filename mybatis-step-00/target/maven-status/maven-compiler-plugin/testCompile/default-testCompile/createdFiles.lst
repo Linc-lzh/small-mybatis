@@ -1,0 +1,9 @@
+cn\bugstack\mybatis\test\TestMetaObject.class
+cn\bugstack\mybatis\test\TestMetaObject$Teca$Stu.class
+cn\bugstack\mybatis\test\po\User.class
+cn\bugstack\mybatis\test\TestMetaObject$Teca.class
+cn\bugstack\mybatis\test\dao\IActivityDao.class
+cn\bugstack\mybatis\test\JDBCTest.class
+cn\bugstack\mybatis\test\po\Activity.class
+cn\bugstack\mybatis\test\ApiTest.class
+cn\bugstack\mybatis\test\dao\IUserDao.class
